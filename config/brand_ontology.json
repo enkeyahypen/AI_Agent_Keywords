@@ -1,0 +1,33 @@
+{
+  "brand": "Herbs Magic",
+  "topics": [
+    "herbs",
+    "ayurveda",
+    "natural wellness",
+    "herbal supplements",
+    "organic skincare",
+    "holistic health",
+    "plant-based remedies",
+    "adaptogens",
+    "turmeric",
+    "ashwagandha",
+    "neem",
+    "natural beauty",
+    "clean beauty",
+    "digestive health",
+    "immunity",
+    "stress relief",
+    "sleep support",
+    "detox",
+    "essential oils",
+    "traditional medicine"
+  ],
+  "excluded_topics": [
+    "crypto",
+    "gambling",
+    "politics",
+    "celebrity gossip",
+    "violence"
+  ],
+  "min_business_fit": 0.35
+}
